@@ -1,0 +1,306 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Texas Joe’s — R11 proof</title><style>
+@font-face{font-family:Picnic;src:url(picnic.otf)}
+@font-face{font-family:Rodeo;src:url(rodeo.otf)}
+@font-face{font-family:Plumber;src:url(plumber.otf)}
+@font-face{font-family:Alamo;src:url(alamo.otf)}
+@font-face{font-family:Magic;src:url(magic.otf)}
+*{box-sizing:border-box}body{margin:0;background:#29251f;color:#30271f;font-family:Picnic,Georgia}
+.proof{color:#f2deb0;text-align:center;font:11px/1.5 system-ui;padding:18px;letter-spacing:2px}
+.page{width:840px;min-height:1188px;margin:0 auto 30px;padding:32px 40px 24px;background:#f6df88;border:2px solid #30271f;outline:1px solid #30271f;outline-offset:-13px;position:relative}
+header{display:flex;justify-content:space-between;align-items:center;padding:0 0 16px;border-bottom:4px double #30271f;gap:22px}header img{width:145px;height:97px;object-fit:contain;mix-blend-mode:multiply}h1{font:40px/1 Rodeo;margin:0;color:#8c3026;letter-spacing:1px}header p{font:14px/1.4 Picnic;margin:12px 0 0;letter-spacing:1px}
+h2{font:40px/1 Rodeo;color:#8c3026;display:flex;align-items:center;gap:18px;margin:26px 0 14px}h2:before,h2:after{content:'';height:3px;border-top:1px solid currentColor;border-bottom:1px solid currentColor;flex:1}h3{font:19px/1.2 Plumber;margin:0 0 12px;color:#8c3026}
+.service{font:14px/1.5 Picnic;text-align:center;margin:0 0 18px}.box{border:1.5px solid #30271f;padding:19px 18px}.split{display:grid;grid-template-columns:1fr 1fr;gap:16px 30px}.entry{break-inside:avoid}.entryline{display:flex;align-items:baseline;gap:10px;font:22px/1.25 Picnic}.entryline span{min-width:0}.entryline i{flex:1;min-width:6px;border-bottom:1px dotted #8c7b5d}.entryline b{font:inherit;white-space:nowrap;font-variant-numeric:tabular-nums}.detail{font:12px/1.4 Picnic;margin-top:4px}.food>.box:first-of-type{padding:24px 18px;background:#efcf70;box-shadow:4px 4px 0 #8c3026}.food>.box:first-of-type .entryline{font-size:26px}.food section .entry{margin:14px 0}.food section:nth-of-type(1){padding:0 18px}.food section:last-of-type .entryline{font-size:28px}.food footer{margin-top:28px}
+footer{border-top:3px double #30271f;padding-top:12px;margin-top:20px;font:10px/1.55 Picnic;text-align:center}
+.drinks{background:#f3e6bd}.drinks h2{font-size:30px;margin:19px 0 10px}.drinks .entryline{font-size:17px}.drinks .split{gap:10px 28px}.drinks .box{padding:14px 16px}.drinks .box .entry{margin-bottom:8px}.drinks .service{font-size:11px;margin:0 0 12px}.drinks .detail{font-size:10px;line-height:1.35}.drinks h3{font-size:16px;margin-bottom:8px}.drinks header img{height:78px;width:120px}.drinks header h1{font-size:36px}.drinks header p{font-size:11px}.cocktails{padding:0 2px}.drinks footer{font-size:9px}
+@media(min-width:1750px){body{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:25px}.proof{width:100%;padding-bottom:0}.page{margin:0 0 30px}}
+@media(max-width:860px){.page{width:96%;padding:28px;min-height:0}.entryline{font-size:19px}.food>.box:first-of-type .entryline{font-size:22px}h1{font-size:32px}.split{gap:15px 20px}}
+@media print{@page{size:A3 portrait;margin:0}body{background:none}.proof{display:none}.page{width:297mm;min-height:420mm;margin:0;padding:12mm 15mm;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}.entryline{font-size:26px}.food>.box:first-of-type .entryline{font-size:30px}.drinks .entryline{font-size:21px}.detail,.drinks .detail{font-size:13px}.drinks .split{gap:15px 30px}.drinks h2{font-size:38px}}
+
+/* Joe’s heading and subtitle correction */
+h1,h2,.drinks h2{font-family:Picnic,Georgia;font-weight:700}h3{font-family:Picnic,Georgia;font-weight:700}.barbecue-title{margin-bottom:7px}.smoker-subtitle{font:700 19px/1.3 Picnic,Georgia;text-align:center;margin:0 0 12px;color:#30271f;letter-spacing:1px}
+
+/* Item-name face clarified by Joe: Plumber. */
+.entryline,.food>.box:first-of-type .entryline,.drinks .entryline{font-family:Plumber,Georgia}.barbecue-title{font-family:Rodeo,Georgia;font-weight:normal}
+
+/* One shared typographic measure, rather than two independent headings. */
+.barbecue-lockup{display:flex;align-items:center;gap:22px;margin:28px 0 17px;color:#8c3026}
+.barbecue-lockup:before,.barbecue-lockup:after{content:'';flex:1;border-top:3px double currentColor}
+.barbecue-type{display:inline-flex;flex-direction:column;width:max-content}
+.barbecue-type .barbecue-title{display:block;font:normal 58px/.95 Rodeo,Georgia;margin:0;padding:0;letter-spacing:0;color:inherit}
+.barbecue-title:before,.barbecue-title:after{display:none}
+.barbecue-type .smoker-subtitle{display:flex;justify-content:space-between;width:100%;font:700 17px/1 Plumber,Georgia;letter-spacing:0;margin:5px 0 0;color:inherit;text-align:left}
+.smoker-subtitle span{display:block;white-space:pre}
+@media(max-width:580px){.barbecue-type .barbecue-title{font-size:42px}.barbecue-type .smoker-subtitle{font-size:13px}.barbecue-lockup{gap:10px}}
+
+.detail,.drinks .detail,.service,.drinks .service,footer{font-family:Plumber,Georgia}
+.sides-columns{align-items:start}.side-column{display:flex;flex-direction:column;gap:18px}
+.chili-feature{border-bottom:2px solid #8c3026;padding:0 0 15px;margin-bottom:1px;color:#8c3026}
+.chili-feature .entryline{font:normal 35px/1.05 Plumber,Georgia}.chili-feature .detail{font:16px/1.35 Plumber,Georgia;color:#30271f;margin-top:8px}.chili-feature .detail strong{font-size:21px;font-weight:normal}
+
+/* Final hierarchy and legibility pass */
+.page{padding:30px 38px 25px}.food .entryline{font-size:24px}.food .detail{font-size:14px}.food .service{font-size:16px}.food .side-column{gap:19px}.food .chili-feature .entryline{font-size:35px}.food .chili-feature .detail{font-size:16px}.drinks .detail{font-size:12px}.drinks .entryline{font-size:19px}.drinks .service{font-size:13px}.drinks .split{gap:13px 28px}.drinks .box .entry{margin-bottom:9px}.drinks header p{font-size:13px}footer,.drinks footer{font-size:11px}
+
+/* Big Smoke Signal: newspaper composition, original engraved artwork */
+.page,.page.drinks{background:#f4eedf;color:#211f1b;border:0;outline:none;padding:28px 38px}.page h2,.page h3,.page h1,.barbecue-lockup,.chili-feature{color:#211f1b}.paper-head{display:block;padding:0;border:0;margin:0 0 20px}.edition{font:15px Plumber;letter-spacing:3px;border-top:3px double #211f1b;padding:8px 0;display:flex;justify-content:space-between}.paper-head h1,.drinks .paper-head h1{font:64px/.95 Rodeo;text-align:center;letter-spacing:1px;margin:8px 0 0}.skyline{height:122px;overflow:hidden;margin:0 -10px;position:relative}.paper-head .skyline img{position:absolute;width:100%;height:auto;max-width:none;top:-125px;mix-blend-mode:multiply}.strap{border-top:1px solid;border-bottom:3px double;text-align:center;padding:7px;font:14px Plumber;letter-spacing:2px}.food>.box:first-of-type{box-shadow:none;background:none;border:0;border-top:2px solid;border-bottom:2px solid;padding:20px 0}.box{border:0;padding:0}.barbecue-lockup{margin:15px 0 10px;gap:10px}.barbecue-lockup:before,.barbecue-lockup:after{border:0}.barbecue-type .barbecue-title{font-size:52px}.smoker-art{float:right;width:180px;height:144px;margin:6px 0 0 8px;overflow:hidden}.smoker-art img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}.food>.service{text-align:left;max-width:510px}.food>.box{clear:both}.food h2{font-family:Plumber;font-weight:normal;font-size:35px;letter-spacing:2px;margin:22px 0 13px}.food h2:before,.food h2:after{height:1px;border:0;background:#211f1b}.food section:nth-of-type(1){border-bottom:1px solid;padding:0 0 10px}.sides-columns>.side-column+div{border-left:1px solid #211f1b;padding-left:22px}.chili-feature{border:3px double #211f1b;padding:13px 12px}.food .chili-feature .entryline{font-size:35px}.heritage-signoff{float:right;width:115px;margin-top:-72px}.heritage-signoff img{width:100%;mix-blend-mode:multiply}.food section:last-of-type{padding-right:150px}.drinks header{margin-bottom:12px}.drinks .skyline{height:95px}.drinks .skyline img{top:-132px}.drinks .paper-head h1{font-size:54px}.drinks h2{font-family:Plumber;font-weight:normal;letter-spacing:2px}.drinks h3{font-family:Plumber;font-weight:normal}.drinks .box{border-top:1px solid;border-bottom:1px solid;padding:12px 0}.drinks .cocktails{border-bottom:1px solid;padding-bottom:14px}.entryline i{border-bottom:0}footer{clear:both;border-top:3px double}.proof{font-family:system-ui}
+
+/* Recompose the newspaper as a front page and a companion drinks page. */
+.paper-head .skyline{height:auto;overflow:visible;margin:0;position:static;line-height:0}
+.paper-head .skyline img,.drinks .paper-head .skyline img{position:static;display:block;width:100%;height:auto;max-width:100%;object-fit:contain;margin:0;mix-blend-mode:multiply}
+.paper-head h1{border-bottom:0;margin:10px 0 0}
+.food .paper-head .skyline{margin:-20px 0 -22px}
+.drinks .paper-head .skyline{display:none}
+.drinks .paper-head{border-top:0;margin-bottom:22px}
+.drinks .paper-head h1{font-size:38px;line-height:1.1;text-align:left;margin:8px 0 12px}
+.drinks .paper-head .strap{font:normal 29px/1.15 Plumber;letter-spacing:1px;text-align:left;padding:10px 0;border-bottom:3px double}
+.drinks .paper-head .edition{font-size:12px;letter-spacing:2px}
+.barbecue-lockup{clear:both;margin-top:24px}.food>.service{text-align:center;max-width:none}
+.drinks .cocktails{column-gap:36px}.drinks .box.split>div+div{border-left:1px solid;padding-left:20px}
+
+/* Fixed A3 composition. The image frame trims only the source's white margins. */
+.page,.page.drinks{width:840px;height:1188px;min-height:1188px;padding:28px 38px 23px;overflow:visible;position:relative}
+.food .paper-head{height:220px;position:relative;margin:0 0 14px;padding:0}
+.paper-head .edition{height:29px;font-size:12px;padding:5px 0;position:relative;z-index:3}
+.food .paper-head h1{position:absolute;top:35px;left:0;right:0;font:66px/.95 Rodeo;letter-spacing:1px;text-align:center;margin:0;z-index:2;text-shadow:0 1px #f4eedf}
+.food .paper-head .skyline{position:absolute;top:39px;left:-10px;right:-10px;height:153px;margin:0;overflow:hidden;z-index:1}
+.food .paper-head .skyline img{position:absolute;top:-171px;left:0;width:100%;height:auto;margin:0}
+.food .paper-head .strap{position:absolute;bottom:0;left:0;right:0;font:13px/1 Plumber;padding:7px 0;letter-spacing:2px}
+.food .barbecue-lockup{margin:18px 0 10px}.food .barbecue-type .barbecue-title{font-size:48px}.food .smoker-subtitle{font-size:15px}
+.food .service{font-size:14px;margin-bottom:13px}.food>.box:first-of-type{padding:17px 0}.food>.box:first-of-type .entryline{font-size:25px}.food .split{gap:15px 30px}
+.food h2{font-size:31px;margin:19px 0 10px}.food section .entry{margin:9px 0}.food .entryline{font-size:22px}.food .detail{font-size:13px}.food .side-column{gap:13px}.food .chili-feature{padding:10px}.food .chili-feature .entryline{font-size:31px}.food .chili-feature .detail{font-size:14px}.food .chili-feature .detail strong{font-size:18px}
+.food section:last-of-type .entryline{font-size:25px}.heritage-signoff{width:80px;margin-top:-55px}.page footer{font-size:9px;line-height:1.4;margin-top:16px;padding-top:8px}
+.drinks .paper-head{height:115px;margin-bottom:12px}.drinks .paper-head h1{font-size:38px;margin:8px 0}.drinks .paper-head .strap{font-size:22px;padding:7px 0}.drinks h2{font-size:27px;margin:16px 0 9px}.drinks .entryline{font-size:17px}.drinks .detail{font-size:10.5px;line-height:1.3}.drinks .split{gap:10px 28px}.drinks .box .entry{margin-bottom:7px}.drinks .service{font-size:12px;margin-bottom:10px}.drinks .box{padding:10px 0}.drinks h3{font-size:16px}
+@media print{@page{size:A3 portrait;margin:0}.page,.page.drinks{width:297mm;height:420mm;min-height:420mm;padding:10mm 13.4mm;zoom:1.336;break-after:page}}
+
+.food .paper-head h1{font-size:42px;white-space:nowrap;top:37px}.food .paper-head .skyline{mix-blend-mode:multiply;top:36px;height:160px}.food .paper-head .skyline img{top:-159px}.food .paper-head{height:210px}
+.food .entryline{font-size:20px}.food>.box:first-of-type .entryline{font-size:22px}.food .side-column{gap:10px}.food .split{gap:11px 30px}.food h2{margin:14px 0 8px;font-size:27px}.food .barbecue-type .barbecue-title{font-size:40px}.food .service{font-size:12px}.food .detail{font-size:12px}.food section .entry{margin:7px 0}.food .chili-feature .entryline{font-size:28px}.food .chili-feature .detail{font-size:12px}.food .chili-feature .detail strong{font-size:16px}.food section:nth-of-type(1){padding-bottom:6px}.food footer{margin-top:10px}
+.drinks .paper-head{height:98px}.drinks .paper-head h1{font-size:30px}.drinks .paper-head .strap{font-size:18px}.drinks h2{font-size:24px;margin:12px 0 7px}.drinks .entryline{font-size:15px}.drinks .detail{font-size:9.5px}.drinks .split{gap:8px 24px}.drinks .box .entry{margin-bottom:5px}.drinks .service{font-size:10px;margin-bottom:7px}.drinks .box{padding:8px 0}.drinks footer{font-size:8px;margin-top:12px}
+@media print{.page,.page.drinks{width:840px;height:1188px;min-height:1188px;padding:28px 38px 23px;zoom:1.336}}
+
+.food .paper-head .skyline{top:28px;height:158px;left:0;right:0}.food .paper-head .skyline img{width:125%;max-width:none;left:-12.5%;top:-255px}.food .paper-head .strap{background:#f4eedf;z-index:4}.drinks .paper-head{margin-bottom:22px}.drinks h2:first-of-type{margin-top:10px}
+
+/* Latest editorial direction: clear skyline, larger barbecue, quiet drinks opening. */
+.paper-head .edition{display:none}
+.food .paper-head h1{top:0;font-size:42px;line-height:1;z-index:3}
+.food .paper-head .skyline{top:38px;height:148px}
+.food .paper-head .skyline img{top:-245px}
+.food .barbecue-type{width:84%;max-width:620px}
+.food .barbecue-type .barbecue-title{font-size:52px;letter-spacing:1px;text-align:center;transform:scaleX(1.06)}
+.food .barbecue-type .smoker-subtitle{font-size:15px;margin-top:7px}
+.drinks .paper-head h1{display:none}.drinks .paper-head{height:auto;margin:0 0 18px}.drinks .paper-head .strap{font-size:20px;text-align:center;border-top:3px double;padding:12px 0}
+.chili-feature .detail{line-height:1.5}
+
+/* Editorial hierarchy: expressive section titles, quiet readable item text. */
+.page h2,.drinks h2{font-family:Rodeo,Georgia;font-weight:normal;font-size:29px;letter-spacing:0}
+.food h2.tacos-title{font-family:Picnic,Georgia;font-size:34px;font-weight:normal}
+.food .barbecue-type{width:90%;max-width:690px}.food .barbecue-type .barbecue-title{font-size:58px;letter-spacing:2px;transform:scaleX(1.08);line-height:.95}
+.food .barbecue-type .smoker-subtitle{font-size:14px;margin-top:6px}
+.food .paper-head .strap{font-size:12px;letter-spacing:1.6px}
+.corner-brand{position:absolute;right:25px;bottom:17px;width:142px;z-index:5;padding:0 4px;background:#f4eedf}
+.corner-brand img{width:100%;height:92px;object-fit:contain;display:block;mix-blend-mode:multiply}
+.page footer{position:absolute;left:38px;right:38px;bottom:19px;margin:0;min-height:48px;text-align:left;padding:10px 155px 0 0;font-size:8px;line-height:1.4}
+.food section:last-of-type{padding-right:160px;margin-top:0}.food section:last-of-type h2{font-size:25px;margin:10px 0 7px}.food section:last-of-type .entryline{font-size:22px}
+.food .side-column{gap:9px}.food .service{margin-bottom:10px}.food>.box:first-of-type{padding:13px 0}.food .barbecue-lockup{margin-top:12px}
+.drinks h2{font-size:26px}.drinks h2:last-of-type{font-size:22px}.drinks .paper-head .strap{font-family:Plumber;font-size:19px}
+
+/* Additional approved taco: retain fixed page fit. */
+.food .paper-head{height:182px}.food .paper-head .skyline{top:32px;height:125px}.food .paper-head .skyline img{top:-256px}.food .barbecue-lockup{margin-top:8px}.food .side-column{gap:7px}.food h2{margin-top:11px}.food section .entry{margin:6px 0}
+
+/* Locked A5 master: 840 x 1191.892 drawing units, exported at 148 x 210mm. */
+body{display:block!important;margin:0;background:#fff}.proof{display:none!important}
+.page,.page.drinks{width:840px!important;height:1191.892px!important;min-height:1191.892px!important;margin:0!important;padding:28px 38px 24px!important;position:relative;outline:none}
+.page footer{position:absolute;left:38px;right:38px;bottom:19px;min-height:48px;margin:0;padding:10px 155px 0 0;text-align:left;font:10px/1.3 Plumber}
+.corner-brand{position:absolute;right:25px;bottom:17px;width:142px;z-index:5;padding:0 4px;background:inherit}.corner-brand img{width:100%;height:92px;object-fit:contain;mix-blend-mode:multiply}
+.entryline,.detail,.service{font-family:Plumber}.entryline{font-size:20px!important}.detail{font-size:12px!important;line-height:1.25!important}.drinks .entryline{font-size:17px!important}.drinks .detail{font-size:12px!important}.drinks .split{gap:8px 24px!important}.drinks .cocktails{gap:9px 24px!important}.drinks .service{font-size:12px!important}.drinks .box .entry{margin-bottom:4px!important}.drinks h2{margin:11px 0 7px!important;font-size:25px!important}.drinks .box{padding:8px 0!important}.drinks header{margin-bottom:12px!important}.drinks h3{font-size:15px!important}.drinks footer{font-size:9px!important}
+@media print{@page{size:148mm 210mm;margin:0}.page,.page.drinks{zoom:0.666!important;break-after:page}}
+
+/* A5 clearance pass: no content may touch the footer rule. */
+.food section:first-of-type{text-align:center;padding:0 0 8px!important}.food section:first-of-type .entryline{justify-content:center;gap:16px}.food section:first-of-type .entryline i{display:none}.food section:first-of-type .entry{margin:6px 0!important}.food section:first-of-type .detail{margin-top:2px}
+.food .side-column{gap:8px!important}.food .sides-columns{align-items:start;gap:12px 28px!important}.food .sides-columns .entryline{font-size:19px!important}.food .chili-feature{padding:8px 10px!important}.food .chili-feature .entryline{font-size:27px!important}.food .chili-feature .detail{font-size:12px!important}.food .chili-feature .detail strong{font-size:14px!important}.food .box{padding:10px 12px!important}.food h2{margin:11px 0 7px!important}.food .service{margin-bottom:9px!important}.food section:last-of-type{padding:0 155px 0 0!important;margin:0!important}.food section:last-of-type .entry{margin:5px 0!important}.food section:last-of-type h2{font-size:23px!important;margin-top:10px!important}.food section:last-of-type .entryline{font-size:21px!important}
+.drinks .entryline{font-size:16px!important}.drinks .detail{font-size:11px!important;line-height:1.2!important}.drinks .split{gap:6px 24px!important}.drinks .cocktails{gap:7px 24px!important}.drinks h2{font-size:23px!important;margin:9px 0 6px!important}.drinks .service{margin:0 0 6px!important}.drinks .box .entry{margin-bottom:3px!important}.drinks .box{padding:7px 0!important}.drinks header{height:70px!important;margin-bottom:9px!important}.drinks .paper-head{height:auto!important}.drinks header img{height:56px!important}.drinks .cocktails{padding-bottom:9px!important}
+
+/* 19 Nov typography revision: denser impact, deliberate numerals, designed features. */
+.entryline b{font-family:Rodeo,Georgia,serif!important;font-weight:400!important;font-size:.88em;line-height:1;letter-spacing:.035em;font-variant-numeric:normal}
+
+/* Barbecue becomes a compact display grid rather than names drifting toward remote prices. */
+.food>.barbecue-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px!important;row-gap:9px!important;border-top:2px solid #211f1b;border-bottom:2px solid #211f1b;padding:13px 0 14px!important}
+.barbecue-grid .entry{margin:0!important;padding:0 0 8px;border-bottom:1px solid rgba(33,31,27,.52)}
+.barbecue-grid .entry:nth-last-child(-n+2){border-bottom:0;padding-bottom:0}
+.barbecue-grid .entryline{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px;font-family:Rodeo,Georgia,serif!important;font-size:25px!important;line-height:.96!important;letter-spacing:.012em}
+.barbecue-grid .entryline i{display:none}.barbecue-grid .entryline b{min-width:34px;padding-bottom:1px;text-align:right;font-size:20px!important}
+
+/* Three equal taco columns turn the centred treatment into an intentional lock-up. */
+.food .tacos-section{padding:0!important;border-bottom:1px solid #211f1b}
+.taco-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:stretch;padding:1px 0 10px}
+.taco-grid .entry{margin:0!important;padding:0 14px;text-align:center}
+.taco-grid .entry+.entry{border-left:1px solid rgba(33,31,27,.6)}
+.taco-grid .entryline{display:flex!important;flex-direction:column;align-items:center;justify-content:flex-start!important;gap:7px!important;font-family:Rodeo,Georgia,serif!important;font-size:21px!important;line-height:1!important}
+.taco-grid .entryline span{display:block;max-width:210px}.taco-grid .entryline i{display:none!important}
+.taco-grid .entryline b{display:inline-block;min-width:38px;border-top:1px solid #211f1b;padding-top:5px;font-size:18px!important}
+.taco-grid .detail{max-width:215px;margin:6px auto 0!important;font-size:11px!important;line-height:1.2!important}
+
+/* Texas Red now reads as a full-width newspaper advertisement, not another side row. */
+.food .chili-feature{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 18px;width:100%;margin:0 0 10px;padding:8px 13px 10px!important;border:3px double #211f1b;color:#211f1b;text-align:center}
+.chili-kicker{grid-column:1/-1;width:100%;border-bottom:1px solid #211f1b;padding:0 0 5px;font:14px/1 Plumber,Georgia,serif;letter-spacing:.17em}
+.chili-main{display:flex;align-items:baseline;justify-content:space-between;gap:18px;grid-column:1/-1}
+.chili-main span{font:38px/.95 Rodeo,Georgia,serif;letter-spacing:.025em;text-align:left}.chili-main b{font:25px/1 Rodeo,Georgia,serif;font-weight:400}
+.chili-sub{grid-column:1/-1;width:100%;font:16px/1 Plumber,Georgia,serif;letter-spacing:.08em;text-align:left}
+.food .sides-columns{padding-top:0!important}
+
+/* Tighter food rhythm: the new display treatments earn the space they use. */
+.food h2.tacos-title{margin:10px 0 8px!important}.food h2:not(.barbecue-title){margin-top:9px!important}.food .side-column{gap:7px!important}
+.food .sides-columns .entryline b{font-size:17px!important}.food section:last-of-type .entryline b{font-size:18px!important}
+
+/* A5 production fit: preserve display character without sacrificing any menu line. */
+.food>.barbecue-grid{row-gap:5px!important;padding:10px 0 11px!important}
+.barbecue-grid .entry{padding:0 0 5px}
+.barbecue-grid .entryline{font-size:20px!important;line-height:1!important;gap:9px}
+.barbecue-grid .entryline b{font-size:17px!important;min-width:29px}
+.food .tacos-section{padding-bottom:2px!important}
+.taco-grid{padding:0 0 8px}.taco-grid .entry{padding:0 11px}
+.taco-grid .entryline{font-size:17px!important;line-height:1!important;gap:4px!important}
+.taco-grid .entryline b{font-size:15px!important;min-width:30px;padding-top:3px}
+.taco-grid .detail{font-size:9.5px!important;line-height:1.15!important;margin-top:4px!important}
+.food h2.tacos-title{font-size:31px!important;margin:8px 0 6px!important}
+.food .chili-feature{gap:2px 14px;margin-bottom:7px;padding:6px 11px 7px!important}
+.chili-kicker{font-size:12px;padding-bottom:4px}.chili-main span{font-size:31px}.chili-main b{font-size:21px}.chili-sub{font-size:13px}
+.food .sides-columns{gap:8px 28px!important}.food .side-column{gap:5px!important}.food .sides-columns .entryline{font-size:18px!important}.food .sides-columns .entryline b{font-size:15px!important}
+.food section:last-of-type h2{margin-top:7px!important}.food section:last-of-type .entry{margin:3px 0!important}
+
+/* Keep Plumber readable at A5: suppress decorative contextual ligatures in copy. */
+.detail,.service,footer,.strap,.chili-kicker,.chili-sub{font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0}
+
+/* Second typography pass: Alamo numerals, compact Texas Red, equal attention to drinks. */
+.entryline b,.chili-main b,.chili-number{font-family:Magic,Georgia,serif!important;font-weight:400!important;letter-spacing:.01em}
+.barbecue-grid .entryline{align-items:start}.barbecue-grid .entryline b{align-self:start;padding-top:0;font-size:20px!important}
+
+/* Texas Red remains an advert, but returns to one column within the sides architecture. */
+.food .chili-feature{display:block;width:auto;margin:0 0 2px;padding:7px 9px 8px!important;text-align:left}
+.chili-kicker{width:100%;font-size:10px;line-height:1.05;letter-spacing:.1em;text-align:center;padding-bottom:4px}
+.chili-main{display:flex;align-items:start;justify-content:space-between;gap:10px;margin-top:5px}
+.chili-main span{font-size:25px;line-height:1}.chili-main b{font-size:21px;line-height:1;padding-top:1px}
+.chili-sub{width:100%;font-size:11px;line-height:1.05;letter-spacing:.035em;text-align:left;margin-top:5px}
+.chili-number{font-size:16px;vertical-align:-1px}
+
+/* Drinks: display-led names, top-aligned prices, and a compact editorial rule system. */
+.drinks .entryline{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:start!important;gap:9px!important;line-height:1.05!important}
+.drinks .entryline i{display:none!important}.drinks .entryline span{font-family:Rodeo,Georgia,serif;font-size:14px;letter-spacing:.005em}
+.drinks .entryline b{align-self:start;font-family:Magic,Georgia,serif!important;font-size:18px!important;line-height:1!important;letter-spacing:.01em}
+.drinks .box.split>div .entry,.drinks .cocktails .entry{border-bottom:1px solid rgba(33,31,27,.42);padding:3px 0 4px;margin:0!important}
+.drinks .box.split>div .entry:last-child,.drinks .cocktails .entry:nth-last-child(-n+2){border-bottom:0}
+.drinks .detail{margin-top:3px!important;padding-right:34px}.drinks h3{font-family:Rodeo,Georgia,serif!important;font-size:15px!important;letter-spacing:.02em}
+.drinks .cocktails{align-items:start}.drinks .cocktails .entryline span{font-size:13.5px}
+
+/* Drinks production fit: expressive where it matters, quieter for wine and soda. */
+.drinks .entryline span{font-size:12.5px}.drinks .cocktails .entryline span{font-size:12.25px}.drinks h3{font-size:13px!important}
+.drinks .box.split>div .entry,.drinks .cocktails .entry{padding:1px 0 2px}
+.drinks .detail{font-size:9.5px!important;line-height:1.12!important;margin-top:2px!important}.drinks .box .entry{margin-bottom:0!important}
+.drinks h2{margin:7px 0 4px!important}.drinks .box{padding:5px 0!important}.drinks .cocktails{gap:5px 24px!important;padding-bottom:6px!important}
+.drinks .wine-grid .entryline span,.drinks .soda-grid .entryline span{font-family:Plumber,Georgia,serif;font-size:14.5px;letter-spacing:0}
+.drinks .wine-grid .entry,.drinks .soda-grid .entry{border-bottom:0;padding:1px 0 2px}
+.drinks .wine-grid h3{font-family:Plumber,Georgia,serif!important;font-size:13px!important}
+.drinks .service{margin-bottom:4px!important}
+
+/* Alternative concept: A5 landscape, composed as a wide newspaper spread. */
+.page,.page.drinks{width:1191.892px!important;height:840px!important;min-height:840px!important;padding:22px 34px 20px!important;overflow:hidden}
+@media print{@page{size:210mm 148mm;margin:0}.page,.page.drinks{width:1191.892px!important;height:840px!important;min-height:840px!important;zoom:.666!important;break-after:page}}
+.page footer{left:34px;right:34px;bottom:15px;min-height:38px;padding:8px 145px 0 0;font-size:8px;line-height:1.25}
+.corner-brand{right:24px;bottom:11px;width:126px}.corner-brand img{height:76px}
+
+/* Food masthead: title and skyline share a lateral field. */
+.food .paper-head{height:132px;margin:0 0 8px}
+.food .paper-head h1{top:8px;left:0;right:auto;width:42%;font-size:48px;line-height:.82;text-align:left;white-space:normal;letter-spacing:1px;text-shadow:none}.food .paper-head h1 span{display:block;white-space:nowrap}
+.food .paper-head .skyline{top:0;left:38%;right:0;height:105px;overflow:hidden}
+.food .paper-head .skyline img{width:128%;max-width:none;left:-14%;top:-248px}
+.food .paper-head .strap{left:0;right:0;bottom:0;padding:6px 0;font-size:11px;text-align:left;letter-spacing:1.7px}
+
+.food .barbecue-lockup{margin:7px 0 5px}.food .barbecue-type{width:72%;max-width:720px}.food .barbecue-type .barbecue-title{font-size:45px}.food .barbecue-type .smoker-subtitle{font-size:11px;margin-top:4px}
+.food .service{font-size:10px!important;line-height:1.25;margin:0 0 6px!important}
+.food>.barbecue-grid{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:22px!important;row-gap:5px!important;padding:8px 0 9px!important}
+.barbecue-grid .entry:nth-last-child(-n+4){border-bottom:0;padding-bottom:0}.barbecue-grid .entryline{font-size:16.5px!important;gap:7px}.barbecue-grid .entryline b{font-size:18px!important}
+
+.food .tacos-section{padding:0 0 5px!important}.food h2.tacos-title{font-size:27px!important;margin:5px 0 4px!important}.taco-grid{padding:0 0 5px}.taco-grid .entry{padding:0 22px}.taco-grid .entryline{font-size:15px!important;gap:2px!important}.taco-grid .entryline b{font-size:15px!important;padding-top:2px}.taco-grid .detail{font-size:8.5px!important;margin-top:3px!important;max-width:300px}
+
+.food>h2{font-size:24px!important;margin:5px 0 4px!important}.food .sides-columns{grid-template-columns:1fr 1.18fr;gap:8px 34px!important;padding:4px 10px!important}.food .side-column{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:4px 22px!important}.food .side-column .chili-feature{grid-column:1/-1}.food .sides-columns>.side-column+div{padding-left:24px}.food .sides-columns .entryline{font-size:14px!important}.food .sides-columns .entryline b{font-size:16px!important}.food .sides-columns .detail{font-size:8.5px!important}.food .chili-feature{margin-bottom:2px;padding:5px 8px 6px!important}.chili-kicker{font-size:8.5px}.chili-main span{font-size:22px}.chili-main b{font-size:18px}.chili-sub{font-size:9px}.chili-number{font-size:14px}
+.food section:last-of-type{position:absolute;left:34px;bottom:62px;width:330px;padding:0!important}.food section:last-of-type h2{font-size:20px!important;margin:0 0 3px!important}.food section:last-of-type .entryline{font-size:15px!important}.food section:last-of-type .entryline b{font-size:16px!important}
+
+/* Drinks use the landscape width as a ledger, not a stretched portrait page. */
+.drinks .paper-head{height:48px!important;margin:0 0 5px}.drinks .paper-head .strap{font-size:15px;padding:8px 0}
+.drinks h2{font-size:24px!important;margin:7px 0 4px!important}.drinks h3{font-size:12px!important;margin-bottom:4px!important}
+.drinks .beers-grid{grid-template-columns:1fr 1.35fr;gap:4px 34px!important;padding:4px 0!important}.drinks .beers-grid>div+div{padding-left:24px}
+.drinks .entryline span{font-size:11.5px}.drinks .entryline b{font-size:16px!important}.drinks .detail{font-size:8px!important;line-height:1.08!important;margin-top:1px!important;padding-right:20px}
+.drinks .box.split>div .entry,.drinks .cocktails .entry{padding:1px 0}
+.drinks .cocktails{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 22px!important;padding:1px 0 5px!important;border-bottom:1px solid}.drinks .cocktails .entry{border-bottom:0;border-left:1px solid rgba(33,31,27,.45);padding-left:12px}.drinks .cocktails .entry:nth-child(4n+1){border-left:0;padding-left:0}.drinks .cocktails .entryline span{font-size:10.5px}.drinks .service{font-size:9px!important;margin:0 0 3px!important}
+.drinks .wine-grid{gap:4px 34px!important}.drinks .wine-grid .entryline span,.drinks .soda-grid .entryline span{font-size:11.5px}.drinks .wine-grid .entryline b,.drinks .soda-grid .entryline b{font-size:15px!important}.drinks .wine-grid h3{font-size:11px!important}.drinks .soda-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 24px!important}.drinks .soda-grid .entry{padding:1px 0}.drinks footer{font-size:7px!important}
+
+/* Landscape composition pass: spend the full lower field instead of stacking at its top. */
+.food .taco-grid .entryline{font-size:17px!important;line-height:.98!important;gap:4px!important}
+.food .taco-grid .entryline b{font-size:16px!important;margin-top:1px}
+.food .taco-grid .detail{font-size:11px!important;line-height:1.15!important;margin-top:5px!important;max-width:310px}
+.food .taco-grid .entry{padding:0 26px 6px}
+.food .sides-columns{height:170px;grid-template-columns:1fr 1.22fr;align-items:stretch!important;padding:5px 10px 8px!important}
+.food .side-column{height:100%;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);align-content:stretch!important;gap:5px 24px!important}
+.food .side-column:first-child{grid-template-rows:auto repeat(2,minmax(0,1fr));padding-bottom:69px;position:relative}
+.food .side-column:last-child{grid-template-rows:repeat(3,minmax(0,1fr))}
+.food .side-column .entry{display:flex;flex-direction:column;justify-content:flex-start;margin:0!important;padding:5px 0;border-bottom:1px solid rgba(33,31,27,.28)}
+.food .side-column .chili-feature{grid-column:1/-1;height:58px;margin:0 0 1px!important;padding:4px 8px!important;overflow:hidden}
+.food .side-column .chili-kicker{font-size:7px!important;padding-bottom:2px}.food .side-column .chili-main{margin-top:2px}.food .side-column .chili-main span{font-size:20px}.food .side-column .chili-main b{font-size:17px}.food .side-column .chili-sub{font-size:8px;margin-top:2px}.food .side-column .chili-number{font-size:12px}
+.food .sides-columns .entryline{font-size:16px!important;line-height:1.05!important}.food .sides-columns .entryline b{font-size:17px!important}.food .sides-columns .detail{font-size:10px!important;margin-top:4px!important}
+.food .sides-columns>.side-column+div{padding-left:26px}
+.food .sides-columns .side-column:last-child .entry:last-child{grid-column:2;grid-row:3;border-bottom:0;border-top:1px solid #211f1b}
+.food section.dessert-feature{position:absolute;left:34px;bottom:61px;width:455px;height:67px;display:grid;grid-template-columns:minmax(0,1fr) 105px;align-items:center;border:3px double #211f1b;padding:5px 11px 5px 14px!important;margin:0!important;background:#f4eedf;z-index:3}
+.food .dessert-feature .dessert-copy{min-width:0}.food section.dessert-feature h2{display:block!important;margin:0 0 3px!important;padding:0!important;font:16px/1 Rodeo,Georgia,serif!important;letter-spacing:.035em;text-align:left}.food .dessert-feature h2:before,.food .dessert-feature h2:after{display:none}.food section.dessert-feature .entry{margin:0!important}.food section.dessert-feature .entryline{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;font:18px/1 Rodeo,Georgia,serif!important}.food .dessert-feature .entryline i{display:none}.food section.dessert-feature .entryline b{font-size:18px!important}.food .dessert-feature img{width:98px;height:54px;object-fit:contain;mix-blend-mode:multiply;opacity:.88}
+.pit,.taco-strip,.lower{color:#211f1b;font-family:Plumber}
+.pit{display:grid;grid-template-columns:30% 1fr;gap:22px;border-bottom:3px double;padding:18px 0 15px}
+.pit-caption{align-self:center}.pit-caption strong{display:block;font:32px/1 Rodeo}.pit-caption em,.choices em{display:block;font:19px/1.15 Picnic}.pit-caption em{margin:5px 0 12px}.pit-caption p,.choices p{font:15px/1.18 Plumber;margin:0}
+.cuts,.side-list>div{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.cuts .entry{padding:7px 0;border-bottom:1px solid #aba391}.cuts .entry:nth-last-child(-n+2){border:none}
+.cuts .entryline,.side-list .entryline{display:flex;align-items:flex-start;justify-content:space-between;gap:6px}.cuts .entryline{font:18px/1.12 Rodeo!important}.cuts i,.side-list .entryline i{display:none}.cuts b,.side-list b,.lower i,.choices i{font:19px/1 Magic!important}
+.taco-strip{padding:12px 0 16px;border-bottom:1px solid;text-align:center}.taco-strip>strong{font:29px/1 Picnic}.choices{display:grid;grid-template-columns:repeat(3,1fr);margin-top:8px}.choices>div{padding:0 14px}.choices>div+div{border-left:1px solid #aaa18f}.choices b{font:22px/1 Rodeo}.choices em{margin:4px 0}.choices i{display:block}.choices p{margin:5px auto 0;max-width:308px}
+.lower{display:grid;grid-template-columns:205px 1fr 155px;gap:22px;align-items:center;margin-top:18px}.chili-ad{border:3px double;text-align:center;padding:14px 7px}.chili-ad small,.pie small{display:block;font:14px/1.1 Plumber}.chili-ad strong{display:block;font:36px/.92 Rodeo;margin:10px 0}.chili-ad span{display:block;font:17px Plumber;margin-bottom:7px}.side-list>strong{font:24px/1 Rodeo}.side-list>div{margin-top:7px;gap:0 20px}.side-list .entry{padding:6px 0;border-top:1px solid #c5bba8}.side-list .entryline{font:18px/1.05 Plumber!important}.side-list .detail{font:12px/1.1 Plumber!important;margin-top:3px}.pie{text-align:center;border-left:1px solid #aaa18f;padding-left:15px}.pie img{width:112px;height:133px;object-fit:contain;mix-blend-mode:multiply;display:block;margin:7px auto}.pie strong{font:17px Rodeo}.pie i{margin-left:4px}
+.pie{align-self:start}.pie img{height:105px;width:90px}.pie strong{display:block;white-space:nowrap;font-size:14px}.pit-caption p,.choices p,.chili-ad small{font-feature-settings:"liga" 0,"calt" 0,"dlig" 0}
+.bar{color:#211f1b;font-family:Plumber}.bar-top,.bar-bottom{display:grid;gap:28px}.bar-top{grid-template-columns:32% 1fr}.bar-bottom{grid-template-columns:54% 1fr;border-top:3px double;padding-top:14px;margin-top:16px}.bar section{min-width:0}.bar section+section{border-left:1px solid #968f80;padding-left:24px}
+.bar h2{display:block;font:32px/1 Rodeo;letter-spacing:0;margin:0 0 10px;color:inherit}.bar h2:before,.bar h2:after{display:none}.bar-bottom h2{font-size:23px}.bar h3,.bar .service{font:17px/1.1 Picnic;margin:0 0 6px;text-align:left;color:inherit}.bar .box,.bar .cocktails{padding:0;border:none}.bar .beers-grid{display:block}.bar .beers-grid>div+div{margin-top:12px}.bar .entry{border-top:1px solid #c5bba8;padding:4px 0}.bar .entryline{display:flex;justify-content:space-between;align-items:start;gap:8px;font:17px/1.04 Plumber!important}.bar .entryline i{display:none}.bar .entryline b{font:17px/1 Magic!important}.bar .detail{font:13px/1.08 Plumber!important;margin:3px 0 0}.bar .cocktails,.bar .wine-grid,.bar .soda-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px!important}.bar .cocktails .entry{padding:7px 0}.bar .cocktails .entryline span{font:14px/1.08 Rodeo}.bar .cocktails .detail{max-width:280px}.bar .wine-grid .entry,.bar .soda-grid .entry{padding:5px 0}.bar .beers-grid .detail{margin:2px 0}.bar .beers-grid>div:first-child .entryline span{font:13px/1.1 Rodeo}
+.pie{padding:0;border:0}.pie img{width:140px;height:163px;margin:3px auto}.pie strong{font-size:15px}
+.pit,.taco-strip,.bar-bottom{position:relative;border:0}
+.pit:after,.taco-strip:after,.bar-bottom:before{content:"";position:absolute;left:0;right:0;height:3px;background:#38332a;clip-path:polygon(0 45%,11% 15%,26% 35%,42% 8%,58% 42%,76% 17%,89% 33%,100% 12%,99% 57%,78% 74%,60% 76%,40% 68%,22% 95%,9% 70%,0 88%)}
+.pit:after,.taco-strip:after{bottom:0}.bar-bottom:before{top:0}
+.lonestar{display:flex;align-items:center;gap:12px;padding:5px 8px 8px;margin-bottom:7px;background:#29251f;color:#f4eedf;clip-path:polygon(0 3%,100% 0,99.7% 95%,0 100%)}
+.lonestar span{font:34px Georgia}.lonestar strong{display:block;font:23px/1 Rodeo;letter-spacing:.02em}.lonestar small{display:block;font:15px/1.2 Picnic}.lonestar b{font:23px Magic;margin-left:auto}.bar .beers-grid>div+div{margin-top:8px}
+.food .press-head{height:140px;display:grid;grid-template-columns:1fr 405px 1fr;gap:12px;align-items:center;border-block:3px double;padding:0;text-align:center}.food .press-head img{width:100%;height:133px;object-fit:contain;mix-blend-mode:multiply}.press-head span{font:16px/1.3 Picnic}.lonestar{background:transparent;color:#211f1b;border-block:3px double;clip-path:none;padding:1px 3px;gap:8px}.lonestar svg{width:65px;height:61px;mix-blend-mode:multiply;flex:none}
+.food header.press-head{display:grid;grid-template-columns:1.08fr 1fr;gap:6px;align-items:center;height:140px;border:0;padding:0;margin:0}.food .press-head img{width:100%;height:auto;display:block}.press-head .lettering{clip-path:polygon(0 0,100% 0,100% 97%,91% 92%,87% 90%,81% 88%,78% 65%,75% 63%,74% 74%,69% 72%,65% 69%,53% 64%,43% 65%,35% 70%,27% 78%,19% 84%,18% 93%,0 93%)}
+.food .panorama{position:relative;height:218px;margin:-16px -26px 0;border:0;padding:0;display:block}
+.food .panorama img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;mix-blend-mode:multiply;mask-image:linear-gradient(112deg,rgba(0,0,0,.25) 3%,rgba(0,0,0,.35) 19%,black 45%)}
+.food .panorama h1{position:absolute;top:7px;left:26px;font:47px/.85 Rodeo;color:#211f1b;letter-spacing:0;text-shadow:0 2px 1px #f4eedf}
+.food .pit{padding:0 0 9px}.food .cuts .entry{padding:5px 0}.food .taco-strip{padding:7px 0 9px}.food .choices{margin-top:4px}.food .choices p{margin-top:3px}.food .lower{margin-top:10px}.food .side-list .entry{padding:4px 0}
+.food .panorama{height:242px}.food .panorama img{object-fit:contain;object-position:right bottom}.food .lower{margin-top:6px}.food .pie img{height:152px}
+.bar .lonestar{position:relative;display:grid;grid-template-columns:95px 1fr auto;gap:8px;padding:0 2px 3px;border-top:0;border-bottom:2px solid}.bar .lonestar svg{width:95px;height:91px;transform:rotate(-4deg)}.bar .lonestar em{font:italic 16px/1 Georgia;display:block;margin-bottom:3px}.bar .lonestar strong{font-size:22px}.bar .lonestar small{font-size:13px}.bar .lonestar b{align-self:center}.bar .beers-grid .entry{padding:2px 0}.bar .beers-grid>div+div{margin-top:4px}
+.bar .original-ad{margin:-3px 0 6px;padding:0 0 4px;border-bottom:2px solid}.original-ad>svg{display:block;width:100%;height:109px;mix-blend-mode:multiply}
+.original-ad>svg{height:auto}.bar .beers-grid .entry{padding:1px 0}
+</style><link rel="stylesheet" href="edition.css"><link rel="stylesheet" href="editorial-r3.css"><link rel="stylesheet" href="r11.css"><style>
+.bar .bar-bottom{grid-template-columns:52% 1fr;gap:16px}
+.bar .fountain{grid-template-columns:1.45fr 1fr;gap:13px;padding-left:12px}
+.bar .fizz{position:relative;padding-left:58px;min-height:185px;display:flex;flex-direction:column;justify-content:center}
+.bar .fizz::before{content:"";position:absolute;left:0;bottom:3px;width:51px;height:171px;background:url("soda-bottles.jpg") -18px -6px/126px 185px no-repeat;filter:grayscale(1) contrast(1.42);mix-blend-mode:multiply}
+.bar .fizz h2{margin-left:0}
+.bar .fizz .entryline{align-items:baseline}
+.bar .bottle-heading{color:#362c25;transform:none}
+.bar .wine-card{grid-template-columns:63px minmax(0,1fr)}
+</style><body><script src="menu-r11.js"></script><script>
+const wineArt=document.querySelector('.bottle-heading svg');
+if(wineArt){wineArt.querySelector('text').insertAdjacentHTML('beforebegin',`<g fill="none" stroke="#f4eedf" stroke-linecap="round">
+<path stroke-width="1.7" d="M33 5q7-1 14 0M33 10q8 1 13 0M34 15q6 1 11 0M35 18l-1 31q0 11-12 22q-7 8-7 13M39 18l-1 32q-1 12-11 21M45 18l1 34q1 9 11 17"/>
+<path stroke-width=".9" d="M18 74l-4 8m9-11-6 11m10-12-6 12m10-13-6 13m10-11-6 12m10-11-6 11m10-10-5 10m10-9-4 9m9-7-3 7m9-5-2 6M14 92l-1 95m4-93-1 77m49-77 1 98m-3-88v73M16 200q23 4 48 0m-47 4q23 4 47-1m-44 5q17 4 39 0"/>
+</g>`)}
+const coupe=document.querySelector('.margarita-mark svg');
+if(coupe){coupe.outerHTML='<img class="house-margarita" src="house-margarita-r6.svg" alt="House margarita served on the rocks or by the pitcher" style="width:110px;height:70px;display:block;margin:0 auto">'}
+const lane=document.querySelector('.pasture-lane');
+if(lane) lane.insertAdjacentHTML('beforeend','<g stroke="#8e816d" stroke-width="1.1"><path d="M742 74q-31 6-61 15t-67 15m-13 1q-17 2-31 1M719 73q-16 5-29 6m-26 14-26 6"/></g>');
+const pasture=document.querySelector('.pasture');
+if(pasture){
+ pasture.style.overflow='visible';
+ pasture.insertAdjacentHTML('beforeend',`<defs>
+ <g id="blades" fill="none" stroke="#756b54" stroke-width="1.1" stroke-linecap="round"><path d="M0 0q-2-5-6-7m6 7q0-8 3-13M1 0q2-5 7-8m-6 8q6-4 9-4"/></g>
+ <g id="bonnet"><path d="M0 0q3-12 1-24m0 18-6-4m6 3 5-4" stroke="#695f4e" stroke-width="1.2" fill="none"/><g fill="#695f4e"><path d="M2-13q-5 0-5-4 4 0 5 4m0-2q4-1 4-5-4 1-4 5m0-4q-4-1-3-4 3 0 3 4m0-2q3-1 2-4-2 0-2 4m0-3q-2-2-1-4 2 1 1 4"/></g></g></defs>
+ <g opacity=".8"><use href="#blades" transform="translate(22 5) scale(.74)"/><use href="#bonnet" transform="translate(352 5) rotate(-8)"/><use href="#bonnet" transform="translate(360 5) rotate(12) scale(.72)"/><use href="#blades" transform="translate(355 5) scale(.85)"/><use href="#blades" transform="translate(645 5) scale(.66)"/><use href="#blades" transform="translate(877 7) scale(.85)"/></g>
+ <path d="M328 5q13-6 24-6m12 1q9 0 17 2M614 3q13-4 27-5m15 1 13 1M848 6q11-2 21-2" fill="none" stroke="#968b75" stroke-linecap="round" stroke-width=".95"/>`);
+}
+</script></body></html>

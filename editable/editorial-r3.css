@@ -1,0 +1,22 @@
+/* Let the longhorn plate lead. Give the smaller boards a common reading rhythm. */
+.food .board-offerings .entryline { font-size:21px!important; line-height:1.05!important }
+.food .board-offerings .entryline b { font-size:18px!important }
+.food .board-family h3 { color:#523728 }
+.food .board-mutton .board-body { grid-template-columns:32% 1fr }
+.food .board-mutton .board-offerings .entryline { font-size:18px!important }
+.food .taco-feature { padding-top:9px; padding-bottom:9px }
+.food .taco-feature h3 { font-size:19px }
+.food .taco-feature p { max-width:344px; line-height:1.14 }
+.food .tejas-pair #tejas-title { width:46%; margin-bottom:6px }
+.food .side-list .entryline { font-size:17px!important }
+.food .side-list .entry { padding:2px 0 }
+.food .red-bill text { font-variant-ligatures:none }
+/* Give each cocktail a distinct reading line without boxing the rows. */
+.bar .mixed { column-gap:24px; margin-top:8px }
+.bar .mixed .entry { padding:8px 0 }
+.bar .mixed .entry + .entry { border-top:1px solid #cfc3ad }
+.bar .mixed .entryline span { font-size:23px }
+.bar .mixed .detail { margin-top:3px }
+.bar .bar-bottom { margin-top:6px; padding-top:12px }
+.bar .wine-table .wine-name { padding-block:2px }
+.bar .fountain .entry { padding-block:3px }

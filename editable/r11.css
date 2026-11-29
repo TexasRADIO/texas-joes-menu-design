@@ -1,0 +1,15 @@
+/* R11: the masthead and Barbeque board are one engraved plate (master-plate-r11.png, 1200 dpi).
+   London, the land, the pasture and the four animals are engraved together; type stays live on top. */
+.food .master-plate{position:absolute;left:-17.027px;top:-17.027px;width:1225.979px;height:429.003px;max-width:none;mix-blend-mode:multiply;z-index:0;pointer-events:none}
+.food .smoke-front,.food .smokehouse{position:relative;z-index:1}
+.food .smoke-front{background:transparent!important}
+.food .smoke-front:before,.food .smoke-front::after{display:none!important}
+.food .board-body>svg{visibility:hidden}
+/* Print with 3 mm bleed: each page grows by a cream border that the plate prints into. */
+@media print{
+  @page{size:216mm 154mm;margin:0}
+  html,body{background:#f4eedf!important;margin:0!important;padding:0!important}
+  html .page.food,html .page.bar{width:1225.946px!important;height:874.054px!important;min-height:874.054px!important;border:17.027px solid #f4eedf!important;margin:0!important;box-sizing:border-box!important}
+  html .page.food{overflow:visible!important}
+  .proof{display:none!important}
+}

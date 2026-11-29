@@ -1,0 +1,345 @@
+/* Section dividers follow the taper of a pen pulled across paper. */
+.page{--pen:#393429;--rule:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1100 6' preserveAspectRatio='none'%3E%3Cpath fill='%23393229' d='M0 3 Q126 1 262 2 T507 1.6 Q648 2.8 771 2 T1100 2.4 Q950 3.6 792 3.3 T531 3.8 Q367 3 245 4 T0 3Z'/%3E%3C/svg%3E")}
+.food .pit:after,.food .taco-strip:after,.bar .bar-bottom:before{height:6px;background:var(--rule) center/100% 100%;clip-path:none}
+.food .pit-caption{width:max-content;max-width:100%}
+.food .pit-caption strong{font-size:36px;letter-spacing:-.025em}
+.food .pit-caption em{font-size:22px;letter-spacing:.065em;margin:1px 0 9px}
+.food .cuts .entry{border-color:#c7bfaf}
+.food .taco-strip>strong{display:inline-flex;align-items:center;gap:13px}
+.food .taco-strip>strong:before,.food .taco-strip>strong:after{content:"";width:47px;height:4px;background:var(--rule) center/100% 100%}
+.food .choices>div+div{border:0}
+.food .choices p{font-size:16px;line-height:1.13}
+.food .chili-ad{position:relative;border:0;padding:12px 8px;background:#ebe2cf;outline:1px solid #726758;outline-offset:-4px;border-radius:2% 1% 2% 1% / 1% 2% 1% 2%}
+.food .chili-ad small{font:17px/1.05 Picnic}
+.food .chili-ad strong{margin:7px 0;transform:rotate(-1.5deg)}
+.food .side-list .entry{border-top:0;border-bottom:1px solid #c8beac}
+.food .side-list .entry:nth-last-child(-n+2){border-bottom:0}
+.food .pie small{font:17px/1 Picnic}
+.bar .original-ad{position:relative;border-bottom:0;padding-bottom:6px}
+.bar .original-ad:after{content:"";height:5px;position:absolute;inset:auto 0 0;background:var(--rule) center/100% 100%}
+.bar .cocktails .entry{border-color:#bfb5a3}
+.bar .cocktails .entry:nth-child(-n+2),.bar .beers-grid h3+.entry,.bar .wine-grid h3+.entry,.bar .soda-grid .entry:nth-child(-n+2){border-color:transparent}
+.bar .bar-bottom{padding-top:16px}
+.bar .service{margin-bottom:8px}
+.bar h3{letter-spacing:.025em}
+.bar .bar-bottom section+section,.bar .bar-top section+section{border-color:#bcb3a2}
+@media print{@page{size:210mm 148mm;margin:0}.page:last-child{break-after:auto}}
+.smoker-title{display:block;width:100%;max-width:306px;height:auto;margin:0 0 9px;fill:currentColor}
+.food .chili-ad small{font-size:14px;white-space:nowrap}
+.bar .entryline span,.bar .detail{font-feature-settings:"liga" 0,"calt" 0,"dlig" 0}
+.bar .beers-grid .entry{border:0;padding:2px 0}
+@font-face{font-family:Cosmic;src:url(cosmic.otf)}
+.page .corner-brand{background:transparent;padding:0;bottom:16px;right:32px;width:105px}
+.page .corner-brand img{height:auto;mix-blend-mode:normal}
+.page footer{right:152px;padding-right:0}
+.food .pie{display:flex;flex-direction:column;align-items:center;gap:5px}
+.food .pie strong{order:1}
+.food .pie img{order:2;width:116px;height:121px;margin:0}
+.bar .cocktail-head{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-bottom:5px;border-bottom:3px double #514938}
+.bar .cocktail-head h2{font:49px/.97 Cosmic,Rodeo;margin:0 0 4px;letter-spacing:.035em}
+.cocktail-head p{font:16px/1 Picnic;margin:0;text-align:right}
+.bar .rita{margin:9px 0 5px;display:grid;grid-template-columns:108px 1fr;gap:14px;align-items:center;background:#eae1ce;padding:8px 11px}
+.bar .rita h3{font:23px/1 Picnic;margin:0;transform:rotate(-4deg);text-align:center;border-block:1px solid;padding:7px 0}
+.rita>div,.mixed{display:grid;grid-template-columns:1fr 1fr;gap:0 19px}
+.bar .rita .entry{border:0;padding:2px 0}
+.bar .rita .entry:last-child{grid-column:1/-1}
+.bar .rita .entry:last-child .detail{margin-top:1px}
+.bar .mixed .entry{padding:6px 0;border-color:#c1b8a5}
+.bar .mixed .entryline span{font:22px/1 Plumber}
+.bar .mixed .detail{font-size:14px!important;line-height:1.1!important}
+.bar .fountain{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:start}
+.bar .fizz h2{display:block;width:max-content;margin:0 0 8px 2px;transform:rotate(-3deg);font:34px/.95 Cosmic;letter-spacing:.02em;border-bottom:3px double;padding:0 4px 3px}
+.bar .zero{border-left:1px solid #bcb3a2;padding-left:12px}
+.bar .zero h2{font:25px/1 Picnic;margin:0 0 9px}
+.bar .fountain .entry{padding:3px 0}
+.bar .fountain .detail{margin:1px 0 0}
+.bar .rita{grid-template-columns:125px 1fr;gap:14px}
+.bar .rita h3{font-size:20px}
+.bar .cocktail-head h2{font-size:58px}
+.bar .cocktail-head:after{content:"";flex:1;height:5px;background:var(--rule) center/100% 100%}
+.bar .cocktail-head p{order:1}
+.bar .mixed .entryline span{font-feature-settings:"liga" 0,"dlig" 0,"calt" 0}
+.bar .wine-card{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;align-items:center}
+.bar .bottle-heading{margin:0;transform:rotate(-3deg)}
+.bottle-heading svg{display:block;width:100%;height:auto}
+.wine-table{width:100%;border-collapse:collapse;color:#211f1b}
+.wine-table thead th{font:15px/1 Picnic;text-align:right;padding:0 0 4px}
+.wine-table tbody{border-top:2px solid #605744}
+.wine-table .wine-kind{text-align:left;vertical-align:top;font:21px/1 Picnic;padding:8px 9px 0 0;width:48px}
+.wine-table .wine-name{text-align:left;font:19px/1 Plumber;font-feature-settings:"liga" 0,"calt" 0;padding:3px 2px 3px 0}
+.wine-name small{display:block;font:13px/1.05 Plumber;margin-top:2px}
+.wine-table td{font:18px/1 Magic;text-align:right;width:53px}
+.wine-table tr+tr :is(td,.wine-name){border-top:1px solid #c6bca9}
+.page .house-figure{font:inherit!important;font-family:Magic!important;font-weight:normal!important;white-space:nowrap;letter-spacing:0}
+.page :is(.entryline,.detail,.service,.wine-name,footer,.choices p,.pit-caption p,.beers-grid p) {font-variant-ligatures:none!important;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0,"rlig" 0!important}
+.page :is(.detail,.wine-name small,.pit-caption p,.choices p,.entryline span,footer,.beers-grid p){text-transform:uppercase}
+.page footer{font-size:10px;line-height:1.2}
+.wine-table thead th:last-child{padding-left:8px}
+.page span.house-figure{display:inline;margin:0;padding:0}
+.bar .wine-table thead th{white-space:nowrap}
+.bar .wine-table td{width:65px}
+.bar .wine-table .wine-name{padding-block:2px}
+.bar .wine-table .wine-name small{margin-top:1px}
+.bar .bar-bottom{margin-top:10px}
+.page .wine-name small{font-variant-ligatures:none!important;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0,"rlig" 0!important;text-transform:uppercase}
+.food .taco-feature{display:grid;grid-template-columns:2fr 1fr;gap:19px;padding:10px 0 12px;border-bottom:2px solid #595144;color:#211f1b}
+.food .taco-feature h2:before,.food .taco-feature h2:after{display:none}
+.food .taco-feature h2,.food .taco-feature h3,.food .taco-feature p{padding:0;letter-spacing:normal;text-align:center}
+.food .tejas-pair h2{display:flex;align-items:baseline;justify-content:center;gap:7px;margin:0 0 7px;font:38px/.97 Cosmic}
+.food .tejas-pair h2 em{font:italic 21px/1 Georgia}
+.tejas-dishes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.food .taco-feature h3{margin:0 0 5px;font:20px/1.1 Rodeo}
+.food .taco-feature h3 b{font:18px/1 Magic;margin-left:4px}
+.food .taco-feature p{margin:0 auto;max-width:355px;font:16px/1.12 Plumber;text-transform:uppercase;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0,"dlig" 0,"rlig" 0}
+.veg-taco{align-self:stretch;border-left:1px solid #a79b86;padding:0 6px 0 16px;display:flex;flex-direction:column;justify-content:center}
+.food .veg-taco h2{display:block;align-self:center;border-block:1px solid #867a65;margin:0 0 8px;padding:2px 8px;font:18px/1 Picnic;transform:rotate(-2deg)}
+.food .veg-taco p{max-width:325px}
+.food .veg-taco h3{font-size:17px;white-space:nowrap}
+@font-face{font-family:PeyoteSerif;src:url(peyote-serif.otf)}
+.food .tejas-pair #tejas-title{display:block;width:96%;margin:0 auto 5px;line-height:0}
+#tejas-title svg{display:block;width:100%;height:auto;overflow:visible}
+.food .panorama{height:216px}
+.food .taco-feature{padding-top:5px}
+.food .tejas-dishes>div+div{border-left:1px solid #b1a693;padding-left:8px}
+.food .tejas-pair #tejas-title{width:70%;margin:1px auto 6px}
+.tejas-dishes{position:relative}
+.food .tejas-dishes>div+div{border-left:0}
+.versus{position:absolute;top:0;left:50%;transform:translateX(-50%) rotate(-6deg);font:bold italic 17px/1 Georgia;letter-spacing:-.04em;border-block:1px solid #746958;padding:1px 5px}
+.food .taco-feature{padding-block:9px 12px}
+.food .tejas-pair #tejas-title{margin-inline:auto!important}
+.food .pit{grid-template-columns:38% minmax(0,1fr);gap:23px}
+.food .pit-caption{width:100%}
+.food .smoker-title{max-width:none;margin-bottom:7px}
+.food .panorama h1{font-size:35px}
+.food .tejas-pair #tejas-title{width:52%}
+.food .cuts .entryline{font-size:17px!important}
+.food .pit-lead{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:4%;padding:0 0 6px;border-bottom:2px solid}
+.press-unit{width:100%;height:181px;mix-blend-mode:multiply}
+.food .pit-lead .pit-caption{width:100%;text-align:left}
+.food .pit-lead .smoker-title{width:95%;margin:0 0 6px}
+.food .pit-lead p{font:15px/1.15 Plumber}
+.animal-cuts{display:grid;grid-template-columns:1.05fr 1fr 1.14fr 1fr;gap:20px;padding:5px 0 9px;border-bottom:2px solid}
+.animal-label{display:flex;gap:10px;align-items:center;height:70px}
+.animal-label svg{width:80px;height:64px;mix-blend-mode:multiply}
+.animal-label h3{font:27px/1 Picnic;margin:0}
+.animal-group .entry{padding:4px 0;border-top:1px solid #bcb19f}
+.animal-group .entryline{display:flex;align-items:baseline;justify-content:space-between;font:18px/1 Plumber!important}
+.animal-group .entryline i{display:none}.animal-group .entryline b{font:17px/1 Magic}
+.food .pit-lead{border-bottom:0}
+.animal-cuts{grid-template-columns:2.25fr 1fr 1.14fr .91fr;align-items:center;gap:23px;padding:6px 0 14px;border-bottom:0}
+.animal-group .entry{border:0;padding:3px 0}
+.animal-label{height:62px;gap:6px}
+.animal-label svg{width:57px;height:54px}
+.animal-label h3{font:25px/1 Picnic}
+.cut-beef{display:grid;grid-template-columns:49% 1fr;gap:0 8px;position:relative;min-height:142px;align-content:center}
+.cut-beef .animal-label{display:contents}
+.cut-beef .animal-label svg{grid-area:1/1/span 4;width:100%;height:145px;align-self:center}
+.cut-beef .animal-label h3{grid-column:2;font:35px/1 Picnic;transform:rotate(-3deg);transform-origin:left;margin-bottom:5px}
+.cut-beef .entry{grid-column:2}
+.cut-pork{align-self:start;padding-top:4px}
+.cut-mutton{align-self:end;padding-bottom:12px}
+.food .taco-feature{border-top:0;border-bottom:0;padding-top:4px;padding-bottom:15px}
+.food .veg-taco{border-left:0;padding-inline:10px}
+.food .veg-taco h3{transform:rotate(-2deg);margin-bottom:9px}
+/* The cow introduces the list; the three smaller groups share a reading baseline. */
+.animal-cuts{grid-template-columns:2.15fr 1fr 1.12fr .95fr;gap:27px;align-items:start;padding-block:9px 16px}
+.cut-beef{grid-template-columns:52% 1fr;column-gap:10px}
+.animal-group:not(.cut-beef){align-self:start;padding:0}
+.animal-group:not(.cut-beef) .animal-label{height:65px;align-items:flex-end;gap:9px;padding-bottom:6px}
+.animal-group:not(.cut-beef) .animal-label svg{height:59px;width:65px}
+.animal-group .entryline{font-size:20px!important;gap:12px}
+.animal-group .entryline b{margin-left:0}
+.animal-group:not(.cut-beef) .entry{max-width:180px}
+.food .smoke-front{position:relative;height:236px;margin:-19px -34px 0;isolation:isolate}
+.smoke-front img{position:absolute;inset:auto 0 0;width:100%;height:auto;mix-blend-mode:multiply;mask-image:linear-gradient(92deg,transparent 0%,rgba(0,0,0,.07) 25%,#000 52%);z-index:-1}
+.food .smoke-front h1{position:absolute;top:11px;left:33px;margin:0;font:46px/.95 Rodeo;letter-spacing:-.025em;color:#211f1b}
+.smoke-caption{position:absolute;left:34px;bottom:4px}
+.food .smoke-caption h2{display:block;margin:0!important;padding:0!important;font:52px/.97 PeyoteSerif!important;text-align:left;letter-spacing:-.02em}
+.food .smoke-caption h2:before,.food .smoke-caption h2:after{display:none}
+.smoke-caption em{display:block;font:18px/1.05 Picnic;letter-spacing:.2em}
+.smoke-caption p{margin:5px 0 0;font:14px/1.12 Plumber;text-transform:uppercase;font-variant-ligatures:none}
+.food .animal-cuts{padding-block:6px 8px;gap:23px;grid-template-columns:2fr 1.03fr 1.18fr .95fr}
+.food .animal-group .entryline{font:22px/1.07 Picnic!important}
+.food .animal-label h3{font-size:24px}
+.food .cut-beef .animal-label h3{font-size:28px}
+.food .animal-group .entry{padding-block:3px}
+.food .tejas-pair #tejas-title{width:38%}
+.food .taco-feature{padding-block:5px 6px}
+.food .taco-feature h3{font-size:17px;margin-bottom:3px}
+.food .taco-feature p{font-size:15px;line-height:1.08}
+.food .lower{margin-top:7px}
+.food .smoke-front{height:258px;background:#f4eedf}
+.food .smoke-front img{width:91%;left:auto;right:0}
+.food .smoke-front h1{font-size:33px;top:18px}
+.food .smoke-caption{bottom:13px}
+/* A single editorial grid: nameplate, pit list, taco feature, then accompaniments. */
+.food .smoke-front{height:195px;margin-bottom:0;overflow:hidden}
+.food .smoke-front img{width:95%;top:0;bottom:auto;mask-image:linear-gradient(85deg,transparent 0%,#0003 19%,#000 46%);object-fit:contain}
+.food .smoke-front h1{font:38px/.94 Rodeo;max-width:355px;top:23px;left:34px}
+.food .smokehouse{position:relative;isolation:isolate;padding:8px 18px 13px;margin:0 -10px 6px}
+.smokehouse:before{content:"";position:absolute;inset:0;z-index:-1;background:#e8dfca;clip-path:polygon(0 .8%,100% 0,99.9% 99%,0 100%)}
+.cut-banner{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;gap:24px}
+.cut-banner>div{display:flex;align-items:baseline;gap:15px}
+.food .cut-banner h2{display:block!important;margin:0!important;font:43px/1 PeyoteSerif!important;letter-spacing:0}
+.food .cut-banner h2:before,.food .cut-banner h2:after{display:none}
+.cut-banner em{font:italic 19px/1 Georgia}
+.cut-banner p{margin:0;font:13px/1.12 Plumber;font-variant-ligatures:none;text-transform:uppercase}
+.cut-lineup{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.cut-lockup{height:57px;display:flex;align-items:end;gap:10px;margin-bottom:4px}
+.cut-lockup svg{width:75px;height:56px;mix-blend-mode:multiply}
+.cut-lockup h3{font:27px/1 Picnic;margin:0 0 5px}
+.cut-family .entry{padding:2px 0}
+.cut-family .entryline{display:flex;align-items:baseline;justify-content:space-between;font:19px/1.05 Plumber!important}
+.cut-family .entryline i{display:none}
+.cut-family .entryline b{font:18px/1 Magic!important}
+.food .taco-feature{padding:6px 0 12px;margin:0}
+.food .tejas-pair #tejas-title{width:39%}
+.food .lower{margin:0;grid-template-columns:1fr 3.05fr .86fr;gap:22px;align-items:start}
+.food .side-list>strong{font:26px/1 Picnic}
+.food .chili-ad{align-self:center;outline:0;background:transparent;border-block:3px double #8a806d;border-radius:0;padding:9px 3px}
+.food .chili-ad strong{font:32px/.88 Rodeo;margin:7px 0}
+.food .pie small{font:22px/1 Picnic}
+.food .pie img{height:107px;width:110px}
+.food .side-list .entry{border:0;padding:4px 0}
+.food .smoke-front{height:217px}
+.food .smoke-front img{width:83%;top:auto;bottom:0}
+.food .cut-banner>div{display:block}
+.food .cut-banner h2{font-size:37px!important}
+.cut-banner em{display:block;font:15px/1 Picnic;letter-spacing:.15em}
+.food .cut-banner{margin-bottom:2px}
+/* Let the skyline run into the pit list, then carry the same margins through the meal. */
+.food{--smoke-ink:#61392d}
+.food .smoke-front{height:233px}
+.food .smoke-front img{width:84%;mask-image:linear-gradient(85deg,transparent,#0002 18%,#000 49%)}
+.food .smoke-front h1{top:20px;font-size:33px;max-width:350px}
+.food .smokehouse{padding:0 0 12px;margin:0;isolation:auto}
+.food .smokehouse:before{display:none}
+.food .cut-banner{position:absolute;left:0;bottom:calc(100% + 7px);display:block;color:var(--smoke-ink)}
+.food .cut-banner h2{font-size:49px!important;color:inherit}
+.food .cut-banner em{font-size:16px;letter-spacing:.24em}
+.food .cut-banner p{margin:7px 0 0;color:#211f1b}
+.cut-lineup{gap:30px}
+.cut-lockup{align-items:center;height:65px}
+.cut-lockup h3{margin:0}
+.cut-lockup svg{height:62px;width:82px}
+.cut-family .entryline{font-size:20px!important}
+.food .taco-feature{padding:12px 0;margin:0 0 8px;border-block:1px solid #afa18b}
+.food .tejas-pair #tejas-title{color:var(--smoke-ink)}
+.food .lower{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto;gap:4px 30px}
+.sides-heading,.food .pie small{font:25px/1 Picnic;color:var(--smoke-ink)}
+.sides-heading{grid-column:1/4;grid-row:1}
+.food .chili-ad{grid-column:1;grid-row:2;align-self:start;border:0;padding:4px 3px 0}
+.food .chili-ad strong{color:var(--smoke-ink);margin:5px 0}
+.food .side-list{grid-column:2/4;grid-row:2}
+.food .side-list>div{margin:0;gap:0 30px}
+.food .side-list .entryline{font-size:16px!important}
+.food .side-list .entry{padding:3px 0}
+.food .pie{grid-column:4;grid-row:1/3;justify-self:center}
+/* Pit board: the hand follows the lettering across, then down to each cut. */
+.food .cut-lineup{grid-template-columns:1.61fr 1.11fr 1.08fr .88fr;gap:19px;align-items:center}
+.board-family{min-width:0}
+.board-family h3{width:max-content;margin:0 0 5px 2px;font:36px/.93 Cosmic;letter-spacing:.015em;transform:rotate(-2deg);transform-origin:left bottom}
+.board-body{display:grid;grid-template-columns:37% 1fr;gap:8px;align-items:center}
+.board-body svg{display:block;width:100%;height:77px;mix-blend-mode:multiply}
+.board-offerings{min-width:0}
+.board-offerings .entry{padding:3px 0}
+.board-offerings .entryline{display:flex;align-items:baseline;justify-content:space-between;gap:4px;font:19px/1 Plumber!important}
+.board-offerings .entryline i{display:none}
+.board-offerings .entryline b{font:17px/1 Magic!important}
+.board-beef h3{font:53px/.9 Cosmic;color:var(--smoke-ink);letter-spacing:.035em;text-shadow:1px 1px #f4eedf,2px 2px #805c49}
+.board-beef .board-body{grid-template-columns:48% 1fr}
+.board-beef svg{height:105px}
+.board-beef .entryline{font-size:24px!important}
+.board-beef .entryline b{font-size:20px!important}
+.board-chicken h3,.board-mutton h3{font-size:29px}
+.board-chicken .board-body,.board-mutton .board-body{grid-template-columns:29% 1fr}
+.board-chicken svg,.board-mutton svg{height:68px}
+.food .smokehouse{padding-bottom:10px}
+.food .taco-feature{padding-block:7px}
+.food .cut-lineup{align-items:end}
+.board-body{align-items:end}
+.board-offerings{align-self:center}
+.board-chicken svg{height:48px}
+.board-pork svg{height:72px}
+.board-mutton svg{height:61px}
+.pecan-bill{grid-column:4;grid-row:1/3;align-self:start;color:#4d3026}
+.pecan-bill svg{display:block;width:100%;mix-blend-mode:multiply}
+.page .corner-brand{width:145px;right:29px;bottom:9px}
+.page footer{right:193px}
+.food .lower{margin-bottom:4px}
+
+/* Low pasture contour carries the four illustrations across the board. */
+.food .cut-lineup{position:relative;grid-template-columns:1.61fr 1.11fr .88fr 1.08fr;padding-bottom:12px}
+.cut-lineup>.pasture{position:absolute;left:0;bottom:0;width:100%;height:16px;pointer-events:none}
+.board-family{position:relative}
+.board-mutton .board-body{grid-template-columns:37% 1fr}
+.board-beef .board-body>svg,.board-chicken .board-body>svg{transform:translateY(4px)}
+.board-mutton .board-body>svg{height:52px}
+/* Print the panorama behind the masthead and into the open shoulder of the cuts board. */
+.food .smoke-front{overflow:visible;pointer-events:none}
+.food .smoke-front img{width:100%;height:auto;left:0;right:auto;top:-8px;bottom:auto;mask-image:none;opacity:1;filter:contrast(1.16)}
+.food .smoke-front h1,.food .cut-banner{paint-order:stroke fill;-webkit-text-stroke:3px #f4eedf}
+.food .cut-banner p{ -webkit-text-stroke:2px #f4eedf }
+.food .smoke-front:before{content:"";position:absolute;inset:-8px 0 -56px;background:#f4eedf;z-index:-2}
+/* Reserve quiet paper in the illustration itself, with a stepped edge following the copy. */
+.food .smoke-front::after{
+  content:"";position:absolute;left:0;right:0;top:-8px;aspect-ratio:3001/733;z-index:-1;
+  background:url("lettering-wash.png") left top/31.724% 100% no-repeat;
+}
+.food .cut-banner,.food .cut-banner p{ -webkit-text-stroke:0;text-shadow:none }
+.board-beef h3{text-shadow:none}
+/* An engraved title leaf inset into the skyline, aligned optically above the cuts. */
+.food .bbq-bookplate{display:block;position:absolute;left:12px;top:0;width:400px;height:auto;overflow:visible}
+.food .smoke-front::after{clip-path:inset(80% 0 0)}
+/* Carry the rider into the open wedge above the last cuts. */
+.food .smoke-front img{width:113%;left:-2%;top:-15px}
+.food .pasture-lane{position:absolute;top:calc(100% + 4px);left:0;width:100%;height:auto;pointer-events:none}
+.board-body>svg{transform-origin:50% 100%}
+.board-beef .board-body>svg{transform:translateY(4px) scale(1.13)}
+.board-pork .board-body>svg{transform:scale(1.12)}
+.board-mutton .board-body>svg{transform:scale(1.12)}
+.board-chicken .board-body>svg{transform:translateY(4px) scale(1.1)}
+
+.food .smoke-front:before{bottom:-100px}
+/* The pasture closes the pit board. The short rule below belongs to the sides list. */
+.food .taco-feature{border:0;margin-bottom:7px;padding-top:12px;padding-bottom:6px}
+.food .lower{position:relative}
+.food .sides-heading{display:flex;align-items:center;gap:12px;color:#61392d}
+.food .sides-heading::after{content:"";flex:1;height:2px;background:#927f64;clip-path:polygon(0 20%,40% 36%,71% 25%,100% 60%,72% 85%,38% 75%,0 93%)}
+.food .red-bill{display:block;width:100%;max-height:157px}
+.food .chili-ad{padding:0;align-self:center}
+.food .pecan-bill{align-self:center}
+.food .tejas-pair #tejas-title{width:43%;margin-bottom:7px}
+.food .taco-feature p{line-height:1.12}
+/* The armadillo, coupe and wine bottle identify each part of the bar. */
+.bar .cocktail-head{border-bottom:0;align-items:center}
+.bar .cocktail-head h2{font:54px/.96 PeyoteSerif;color:#61392d}
+.bar .cocktail-head:after{height:2px;opacity:.65}
+.bar .rita{background:transparent;border-block:1px solid #a08c70;grid-template-columns:119px 1fr;gap:15px;padding:5px 0 7px;margin-top:4px}
+.bar .margarita-mark{color:#61392d;align-self:center;text-align:center}
+.bar .margarita-mark svg{height:51px;width:95px;display:block;margin:0 auto}
+.bar .margarita-mark h3{border:0;transform:rotate(-3deg);padding:0;font:19px/1 Picnic}
+.bar .mixed .entry{border:0;padding:5px 0}
+.bar .bar-top>section:first-child>h2,.bar .fizz h2,.bar .zero h2,.bar .wine-kind,.bar .bottle-heading{color:#61392d}
+.bar .fizz h2,.bar .zero h2{border:0;transform:none;font:28px/1 PeyoteSerif;padding:0;margin:0 0 7px}
+.bar .fountain .entry{border:0}
+.bar .wine-table .wine-name{padding-block:3px}
+.bar .wine-table tbody tr+tr th,.bar .wine-table tbody tr+tr td{border-top-color:#c9beab}
+.bar .rita>.margarita-mark{display:block;min-width:0}
+.bar .margarita-mark svg{overflow:visible}
+
+/* Allergy Finder belongs to the alcohol-free service area, not the footer. */
+.bar .beers-grid h3 small{display:block;margin-top:3px;font:10px/1 Plumber;letter-spacing:.06em}
+.wine-table thead th:first-child small{display:block;text-align:left;font:10px/1 Plumber;letter-spacing:.05em;text-transform:uppercase}
+.bar .zero{display:flex;flex-direction:column}
+.allergy-access{display:grid;grid-template-columns:48px 1fr;align-items:center;gap:8px;margin-top:10px;padding:6px 0 0;border-top:1px solid #a08c70;color:#61392d}
+.allergy-access img{display:block;width:46px;height:46px;mix-blend-mode:multiply}
+.allergy-access div{display:flex;flex-direction:column;align-items:flex-start}
+.allergy-access strong{font:15px/.95 PeyoteSerif;letter-spacing:.01em;white-space:nowrap}
+.allergy-access span{font:10px/1.1 Picnic;letter-spacing:.06em;margin-top:3px;white-space:nowrap}
+
+/* Production proof: readable safety copy and literal letterforms in the title plate. */
+.bbq-bookplate text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0,"rlig" 0}
+.page footer,.drinks footer{font-size:13px!important;line-height:1.15!important;letter-spacing:0!important}
+.accent{display:inline-block;font-family:"Arial Black",Arial,sans-serif;font-size:.86em;font-weight:900;line-height:1;letter-spacing:-.04em}
+.accented-word{white-space:nowrap}
